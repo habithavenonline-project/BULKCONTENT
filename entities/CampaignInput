@@ -1,0 +1,26 @@
+{
+  "name": "CampaignInput",
+  "type": "object",
+  "properties": {
+    "project_id": {
+      "type": "string",
+      "description": "Related project ID"
+    },
+    "product_description": {
+      "type": "string",
+      "description": "Product description text"
+    },
+    "inspiration_keywords": {
+      "type": "string",
+      "description": "Competitor URLs or aesthetic reference words"
+    },
+    "product_image_url": {
+      "type": "string",
+      "description": "Uploaded product image URL"
+    }
+  },
+  "required": [
+    "project_id",
+    "product_description"
+  ]
+}

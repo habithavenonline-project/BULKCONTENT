@@ -1,0 +1,42 @@
+{
+  "name": "ExtractedStyle",
+  "type": "object",
+  "properties": {
+    "project_id": {
+      "type": "string",
+      "description": "Related project ID"
+    },
+    "color_palette": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Array of 4 hex color strings"
+    },
+    "heading_font": {
+      "type": "string",
+      "description": "Suggested heading font name"
+    },
+    "subtitle_font": {
+      "type": "string",
+      "description": "Suggested subtitle font name"
+    },
+    "hooks_en": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "English hook/copy suggestions"
+    },
+    "hooks_es": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Spanish hook/copy suggestions"
+    }
+  },
+  "required": [
+    "project_id"
+  ]
+}

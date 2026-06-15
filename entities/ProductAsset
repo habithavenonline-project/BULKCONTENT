@@ -1,0 +1,26 @@
+{
+  "name": "ProductAsset",
+  "type": "object",
+  "properties": {
+    "name": {
+      "type": "string",
+      "description": "Asset friendly name"
+    },
+    "image_url": {
+      "type": "string",
+      "description": "Stored image URL"
+    },
+    "tags": {
+      "type": "string",
+      "description": "Comma-separated tags for filtering"
+    },
+    "file_size_kb": {
+      "type": "number",
+      "description": "Approximate file size in KB"
+    }
+  },
+  "required": [
+    "name",
+    "image_url"
+  ]
+}

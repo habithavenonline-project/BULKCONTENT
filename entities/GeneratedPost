@@ -1,0 +1,104 @@
+{
+  "name": "GeneratedPost",
+  "type": "object",
+  "properties": {
+    "project_id": {
+      "type": "string",
+      "description": "Related project ID"
+    },
+    "image_url": {
+      "type": "string",
+      "description": "Generated image URL"
+    },
+    "caption_en": {
+      "type": "string",
+      "description": "English caption with hashtags"
+    },
+    "caption_es": {
+      "type": "string",
+      "description": "Spanish caption with hashtags"
+    },
+    "hook_text": {
+      "type": "string",
+      "description": "Text overlay used on the image"
+    },
+    "aspect_ratio": {
+      "type": "string",
+      "enum": [
+        "1:1",
+        "9:16",
+        "16:9"
+      ],
+      "default": "1:1"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "draft",
+        "approved",
+        "regenerate"
+      ],
+      "default": "draft"
+    },
+    "platform": {
+      "type": "string",
+      "enum": [
+        "general",
+        "pinterest",
+        "tiktok"
+      ],
+      "default": "general"
+    },
+    "pinterest_title": {
+      "type": "string",
+      "description": "SEO-optimized Pinterest title"
+    },
+    "pinterest_description": {
+      "type": "string",
+      "description": "Pinterest visual search description"
+    },
+    "tiktok_hook": {
+      "type": "string",
+      "description": "3-second TikTok retention hook"
+    },
+    "tiktok_caption": {
+      "type": "string",
+      "description": "TikTok FYP caption"
+    },
+    "hashtags_regional": {
+      "type": "string",
+      "description": "Region-specific hashtags"
+    },
+    "target_region": {
+      "type": "string",
+      "enum": [
+        "North America",
+        "Europe",
+        "Asia"
+      ],
+      "default": "North America"
+    },
+    "csv_row_num": {
+      "type": "number",
+      "description": "Row number from imported CSV"
+    },
+    "core_topic": {
+      "type": "string",
+      "description": "Core topic from CSV import"
+    },
+    "suggested_vibe": {
+      "type": "string",
+      "description": "Suggested vibe from CSV import"
+    },
+    "active_ctas": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "List of active CTA keys applied to this post"
+    }
+  },
+  "required": [
+    "project_id"
+  ]
+}
